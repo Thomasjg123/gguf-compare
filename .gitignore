@@ -1,3 +1,2 @@
 *.gguf
-*.png
 __pycache__/

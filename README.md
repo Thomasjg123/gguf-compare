@@ -60,7 +60,11 @@ Norm vectors (shape [N], e.g., `attn_norm.weight` with shape [1536]) are 1D arra
 
 ### 6. Python Dequantization Performance
 
-Dequantizing 4.6B parameters through the Python gguf-py library is slow — each tensor is dequantized block-by-block in pure Python/numpy. The full comparison takes several minutes to run.
+Dequantizing 4.6B parameters through the Python gguf-py library is slow - each tensor is dequantized block-by-block in pure Python/numpy. The full comparison takes several minutes to run.
+
+###### 7. Considerations for running your self
+
+###### This is not optimized in the slightest. It took about 50gb or ram to run this program. I also do not know how to make a good visualization without possibly store all the difference in a format like q_8 but also I do not know how so it might have been store in f32 which would be a lot of data to generate.
 
 ## Scripts
 
